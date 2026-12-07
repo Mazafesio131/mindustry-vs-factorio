@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Veredicto y escenarios de uso entre Mindustry y Factorio: conquista de sectores vs megafábricas y ecosistema de mods.">
+  <title>Veredicto y Uso | Mindustry vs. Factorio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true">
+          <rect x="2" y="2" width="32" height="32" rx="4" fill="#0a0f16" stroke="#364966" stroke-width="1.5" />
+          <polygon points="10,9 17,13 17,23 10,27 3,23 3,13" transform="translate(2,0)" fill="none" stroke="#22d3ee" stroke-width="1.8" />
+          <circle cx="24" cy="18" r="6" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="3 2" />
+          <circle cx="24" cy="18" r="2.2" fill="#f59e0b" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title">Mindustry vs. Factorio</span>
+          <span class="brand-sub">Duelo de Sistemas de Ingeniería</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html"><span class="nav-code">01</span> Resumen</a></li>
+          <li><a href="sistemas.html"><span class="nav-code">02</span> Sistemas Técnicos</a></li>
+          <li><a href="veredicto.html" aria-current="page"><span class="nav-code">03</span> Veredicto y Uso</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="container">
+    <section class="hero" aria-labelledby="titulo-veredicto">
+      <div class="eyebrow">Guía de Decisión // Escenarios Reales de Juego</div>
+      <h1 id="titulo-veredicto">
+        Veredicto: <span class="accent-mindustry">conquista de sectores</span> vs.
+        <span class="accent-factorio">megafábricas</span>
+      </h1>
+      <p class="hero-lead">
+        Elegir entre Mindustry y Factorio no depende solo del presupuesto o la estética, sino de qué problema de
+        ingeniería disfrutas resolver: optimización táctica bajo amenaza constante o escalado industrial sin techo en
+        una simulación masiva de largo plazo.
+      </p>
+    </section>
+
+    <section class="section-block" aria-labelledby="titulo-cuando">
+      <div class="section-head">
+        <h2 id="titulo-cuando">¿Cuándo elegir cada sistema?</h2>
+        <span class="section-tag">Criterios de Selección</span>
+      </div>
+
+      <div class="versus-grid">
+        <article class="card card-mindustry">
+          <div class="card-header">
+            <h3 class="accent-mindustry">Elige Mindustry si buscas...</h3>
+            <span class="pill pill-mindustry">Acción + Estrategia</span>
+          </div>
+          <ul class="bullet-list">
+            <li><strong>Ritmo ágil y misiones definidas:</strong> cada sector plantea un terreno con cuellos naturales, recursos concretos y un objetivo claro de supervivencia o asalto.</li>
+            <li><strong>Fusión real con Tower Defense y RTS:</strong> construir fábricas sirve tanto para investigar como para sostener líneas de fuego y ejércitos propios.</li>
+            <li><strong>Partidas rápidas o portátiles:</strong> excelente rendimiento en equipos modestos y teléfonos, con multijugador PvP/cooperativo listo en segundos.</li>
+            <li><strong>Programación imperativa en el mapa:</strong> disfrutar escribiendo lógica tipo ensamblador (MLOG) para controlar unidades, pantallas y defensas inteligentes.</li>
+          </ul>
+        </article>
+
+        <article class="card card-factorio">
+          <div class="card-header">
+            <h3 class="accent-factorio">Elige Factorio si buscas...</h3>
+            <span class="pill pill-factorio">Ingeniería Profunda</span>
+          </div>
+          <ul class="bullet-list">
+            <li><strong>Cadenas industriales complejas:</strong> procesar petróleo, gestionar subproductos, equilibrar proporciones exactas y diseñar módulos reutilizables con balizas.</li>
+            <li><strong>Redes ferroviarias masivas:</strong> proyectar cruces, señales de paso, trenes de suministro y estaciones bajo demanda para abastecer ciudades de producción.</li>
+            <li><strong>Progresión sin reinicio de mapa:</strong> toda tu primera línea artesanal puede convivir o reconvertirse en una megafábrica de miles de SPM en el mismo mundo.</li>
+            <li><strong>Optimización de UPS y precisión:</strong> pulir cuellos de botella microscópicos en sistemas de miles de entidades funcionando a 60 actualizaciones por segundo.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="titulo-escalado">
+      <div class="section-head">
+        <h2 id="titulo-escalado">Escalado de megafábricas vs. conquista de sectores</h2>
+        <span class="section-tag">Arquitectura Macro</span>
+      </div>
+
+      <div class="diagram-grid">
+        <figure class="diagram-card">
+          <figcaption class="diagram-title">
+            <span class="accent-mindustry">Mindustry: Red Interplanetaria de Sectores</span>
+            <span class="pill pill-mindustry">Escala Distribuida</span>
+          </figcaption>
+          <div class="svg-frame">
+            <svg viewBox="0 0 460 160" role="img" aria-label="Diagrama de red de sectores en Mindustry: sectores extractivos enviando recursos hacia plataforma central y sector de asalto">
+              <circle cx="80" cy="45" r="24" fill="#10161f" stroke="#22d3ee" stroke-width="1.6" />
+              <text x="80" y="43" fill="#eef4fa" font-size="9.5" font-family="monospace" text-anchor="middle">Sector A</text>
+              <text x="80" y="55" fill="#22d3ee" font-size="8.5" font-family="monospace" text-anchor="middle">Silicio</text>
+
+              <circle cx="80" cy="118" r="24" fill="#10161f" stroke="#22d3ee" stroke-width="1.6" />
+              <text x="80" y="116" fill="#eef4fa" font-size="9.5" font-family="monospace" text-anchor="middle">Sector B</text>
+              <text x="80" y="128" fill="#22d3ee" font-size="8.5" font-family="monospace" text-anchor="middle">Torio</text>
+
+              <line x1="104" y1="52" x2="188" y2="78" stroke="#10b981" stroke-width="1.8" stroke-dasharray="4 3" />
+              <line x1="104" y1="110" x2="188" y2="85" stroke="#10b981" stroke-width="1.8" stroke-dasharray="4 3" />
+
+              <rect x="190" y="54" width="110" height="54" rx="8" fill="#141c27" stroke="#10b981" stroke-width="2" />
+              <text x="245" y="77" fill="#eef4fa" font-size="10.5" font-family="monospace" text-anchor="middle">Hub Exportador</text>
+              <text x="245" y="94" fill="#10b981" font-size="9" font-family="monospace" text-anchor="middle">Launch Pads</text>
+
+              <line x1="300" y1="81" x2="348" y2="81" stroke="#22d3ee" stroke-width="2.2" />
+
+              <polygon points="396,42 436,65 436,101 396,124 356,101 356,65" fill="#10161f" stroke="#22d3ee" stroke-width="1.8" />
+              <text x="396" y="79" fill="#eef4fa" font-size="9.5" font-family="monospace" text-anchor="middle">Asalto</text>
+              <text x="396" y="93" fill="#22d3ee" font-size="8.5" font-family="monospace" text-anchor="middle">Sector Final</text>
+            </svg>
+          </div>
+        </figure>
+
+        <figure class="diagram-card">
+          <figcaption class="diagram-title">
+            <span class="accent-factorio">Factorio: Megafábrica en Bloques de Ciudad</span>
+            <span class="pill pill-factorio">Escala Continua</span>
+          </figcaption>
+          <div class="svg-frame">
+            <svg viewBox="0 0 460 160" role="img" aria-label="Diagrama de megafábrica en Factorio: malla ferroviaria conectando fundición, circuitos verdes, petróleo y ciencia">
+              <rect x="26" y="20" width="408" height="120" rx="6" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="6 3" />
+              <line x1="162" y1="20" x2="162" y2="140" stroke="#f59e0b" stroke-width="1.3" />
+              <line x1="298" y1="20" x2="298" y2="140" stroke="#f59e0b" stroke-width="1.3" />
+              <line x1="26" y1="80" x2="434" y2="80" stroke="#f59e0b" stroke-width="1.3" />
+
+              <rect x="42" y="32" width="104" height="36" rx="4" fill="#10161f" stroke="#364966" />
+              <text x="94" y="54" fill="#eef4fa" font-size="10" font-family="monospace" text-anchor="middle">Fundición</text>
+
+              <rect x="178" y="32" width="104" height="36" rx="4" fill="#10161f" stroke="#364966" />
+              <text x="230" y="54" fill="#eef4fa" font-size="10" font-family="monospace" text-anchor="middle">Circuitos</text>
+
+              <rect x="314" y="32" width="104" height="36" rx="4" fill="#10161f" stroke="#364966" />
+              <text x="366" y="54" fill="#eef4fa" font-size="10" font-family="monospace" text-anchor="middle">Refinería</text>
+
+              <rect x="42" y="92" width="104" height="36" rx="4" fill="#10161f" stroke="#364966" />
+              <text x="94" y="114" fill="#eef4fa" font-size="10" font-family="monospace" text-anchor="middle">Módulos T3</text>
+
+              <rect x="178" y="92" width="104" height="36" rx="4" fill="#10161f" stroke="#ff7a1a" stroke-width="1.5" />
+              <text x="230" y="114" fill="#f59e0b" font-size="10" font-family="monospace" text-anchor="middle">2.7k+ SPM</text>
+
+              <rect x="314" y="92" width="104" height="36" rx="4" fill="#10161f" stroke="#364966" />
+              <text x="366" y="114" fill="#eef4fa" font-size="10" font-family="monospace" text-anchor="middle">Silos Cohete</text>
+            </svg>
+          </div>
+        </figure>
+      </div>
+
+      <div class="callout" style="margin-top: 1.35rem;">
+        <h3>Diferencia clave en el techo de escala</h3>
+        <p>
+          En <strong>Mindustry</strong>, el crecimiento ocurre <em>horizontalmente entre sectores</em>: conquistas zonas
+          ricas en titanio, torio o silicio para convertirlas en puestos exportadores y canalizar su excedente hacia
+          sectores de alto riesgo como <em>Planetary Launch Terminal</em> o campañas personalizadas.
+        </p>
+        <p>
+          En <strong>Factorio</strong>, el crecimiento ocurre <em>sobre el mismo plano continuo</em>: abandonas la base
+          inicial de arranque para erigir distritos ferroviarios modulares (<em>City Blocks</em>) o plataformas
+          espaciales en <em>Space Age</em>, donde el principal adversario deja de ser la fauna y pasa a ser el
+          rendimiento de cálculo (UPS) del propio procesador.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="titulo-mods">
+      <div class="section-head">
+        <h2 id="titulo-mods">Ecosistema de mods, planos y comunidad</h2>
+        <span class="section-tag">Extensibilidad a Largo Plazo</span>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <caption>Comparación de herramientas de modificación, integración y rejugabilidad</caption>
+          <thead>
+            <tr>
+              <th scope="col">Aspecto del ecosistema</th>
+              <th scope="col" class="col-mindustry">Mindustry</th>
+              <th scope="col" class="col-factorio">Factorio</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Gestor integrado</th>
+              <td>Explorador de mods y mapas directamente dentro del cliente, conectado a GitHub con instalación en un clic.</td>
+              <td>Portal oficial de mods integrado en el juego con sincronización automática al unirse a partidas guardadas o servidores.</td>
+            </tr>
+            <tr>
+              <th scope="row">Tipo de mods populares</th>
+              <td>Campañas y planetas enteros, nuevas facciones de unidades, torretas experimentales y paquetes de scripts Java/JSON.</td>
+              <td>Conversiones totales de cientos de horas (<em>Krastorio 2</em>, <em>Space Exploration</em>, <em>PyAnodon</em>, <em>Bob's &amp; Angel's</em>) y utilidades de planificación.</td>
+            </tr>
+            <tr>
+              <th scope="row">Planos (Blueprints)</th>
+              <td>Sistema de <em>Schematics</em> con texto Base64 compartible al instante, validado por costo de construcción en núcleo.</td>
+              <td>Libros de planos con parámetros dinámicos, actualización masiva, deshacer/rehacer global y cuadrícula alineada al mundo.</td>
+            </tr>
+            <tr>
+              <th scope="row">Multijugador y servidores</th>
+              <td>Fuerte cultura de servidores públicos por rondas (<em>Attack</em>, <em>Hexed</em>, <em>Survival</em>, <em>Sandbox</em>) con plugins personalizados.</td>
+              <td>Partidas cooperativas dedicadas de larga duración, escenarios personalizados y eventos masivos de comunidad.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="titulo-resumen-final">
+      <div class="section-head">
+        <h2 id="titulo-resumen-final">Matriz de decisión rápida</h2>
+        <span class="section-tag">Resumen Práctico</span>
+      </div>
+
+      <div class="cards-grid-3">
+        <article class="card card-mindustry">
+          <div class="card-header">
+            <h3 class="accent-mindustry">Perfil Táctico</h3>
+            <span class="pill pill-mindustry">Mindustry</span>
+          </div>
+          <p>
+            Ideal si valoras partidas contenidas, defensa activa desde el primer minuto, código abierto multiplataforma y
+            control programable de unidades de combate.
+          </p>
+        </article>
+
+        <article class="card card-factorio">
+          <div class="card-header">
+            <h3 class="accent-factorio">Perfil Arquitecto</h3>
+            <span class="pill pill-factorio">Factorio</span>
+          </div>
+          <p>
+            Imprescindible si disfrutas diseñar redes ferroviarias sin bloqueos, resolver química y proporciones de
+            ensamblaje y escalar hacia megafábricas colosales.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>Veredicto Mixto</h3>
+            <span class="pill pill-neutral">Sinergia</span>
+          </div>
+          <p>
+            Muchos ingenieros alternan ambos títulos: <strong>Factorio</strong> para proyectos profundos de fin de semana
+            y <strong>Mindustry</strong> para retos tácticos intensos de 45 minutos.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Mindustry vs. Factorio: Duelo de Sistemas de Ingeniería &middot; Escenarios de uso y ecosistema.</p>
+      <nav class="footer-links" aria-label="Navegación de pie de página">
+        <a href="index.html">Resumen</a>
+        <a href="sistemas.html">Sistemas Técnicos</a>
+        <a href="veredicto.html">Veredicto y Uso</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

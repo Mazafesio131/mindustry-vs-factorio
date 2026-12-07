@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Análisis técnico profundo de Mindustry vs Factorio: logística y transporte, generación eléctrica, defensa integrada y programación lógica.">
+  <title>Sistemas Técnicos | Mindustry vs. Factorio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true">
+          <rect x="2" y="2" width="32" height="32" rx="4" fill="#0a0f16" stroke="#364966" stroke-width="1.5" />
+          <polygon points="10,9 17,13 17,23 10,27 3,23 3,13" transform="translate(2,0)" fill="none" stroke="#22d3ee" stroke-width="1.8" />
+          <circle cx="24" cy="18" r="6" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="3 2" />
+          <circle cx="24" cy="18" r="2.2" fill="#f59e0b" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title">Mindustry vs. Factorio</span>
+          <span class="brand-sub">Duelo de Sistemas de Ingeniería</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html"><span class="nav-code">01</span> Resumen</a></li>
+          <li><a href="sistemas.html" aria-current="page"><span class="nav-code">02</span> Sistemas Técnicos</a></li>
+          <li><a href="veredicto.html"><span class="nav-code">03</span> Veredicto y Uso</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="container">
+    <section class="hero" aria-labelledby="titulo-sistemas">
+      <div class="eyebrow">Subsistema por Subsistema // Auditoría de Arquitectura</div>
+      <h1 id="titulo-sistemas">
+        Análisis técnico profundo de <span class="accent-mindustry">sistemas</span> y
+        <span class="accent-factorio">flujos</span>
+      </h1>
+      <p class="hero-lead">
+        Desglose de los cuatro pilares de ingeniería que definen el comportamiento real de cada fábrica: cómo mueven
+        materiales, cómo estabilizan la red eléctrica, cómo responden ante amenazas armadas y qué nivel de automatización
+        programable ofrecen al jugador avanzado.
+      </p>
+    </section>
+
+    <nav class="subnav-strip" aria-label="Atajos de sección técnica">
+      <a href="#logistica">#01 Logística y Transporte</a>
+      <a href="#energia">#02 Generación y Energía</a>
+      <a href="#defensa">#03 Defensa y Combate</a>
+      <a href="#logica">#04 Lógica y Circuitos</a>
+    </nav>
+
+    <!-- 1. LOGÍSTICA Y TRANSPORTE -->
+    <section id="logistica" class="section-block" aria-labelledby="h-logistica">
+      <div class="section-head">
+        <h2 id="h-logistica">01. Logística y transporte de materiales</h2>
+        <span class="section-tag">Cintas, Inserción y Rutas</span>
+      </div>
+
+      <div class="versus-grid">
+        <article class="card card-mindustry">
+          <div class="card-header">
+            <h3 class="accent-mindustry">Mindustry: Entrada directa sin insertadores</h3>
+            <span class="pill pill-mindustry">Flujo Compacto</span>
+          </div>
+          <p>
+            Las fábricas y taladros inyectan y absorben recursos directamente por contacto lateral con cintas, conductos
+            de masa o descargadores (<em>unloaders</em>). Esto elimina piezas intermedias y favorece diseños celulares
+            densos conocidos como <em>schematics</em>.
+          </p>
+          <ul class="bullet-list">
+            <li><strong>Enrutamiento en bloque:</strong> routers, distribuidores, puentes de fase y <em>overflow gates</em> permiten dividir o priorizar líneas en espacios mínimos.</li>
+            <li><strong>Riesgo de contaminación de cinta:</strong> un solo ítem incorrecto en un router puede atascar toda una batería de torretas si no se filtra con <em>sorters</em>.</li>
+            <li><strong>Transporte pesado:</strong> conductores de masa (<em>mass drivers</em>), unidades aéreas de carga y plataformas de lanzamiento entre sectores.</li>
+          </ul>
+        </article>
+
+        <article class="card card-factorio">
+          <div class="card-header">
+            <h3 class="accent-factorio">Factorio: Doble carril, insertadores y trenes</h3>
+            <span class="pill pill-factorio">Alta Granularidad</span>
+          </div>
+          <p>
+            Cada cinta dispone de <strong>dos carriles independientes</strong>, lo que permite transportar dos materiales
+            distintos en la misma banda sin mezclarlos. La transferencia hacia máquinas exige insertadores con filtros,
+            capacidad de pila y prioridad de lado.
+          </p>
+          <ul class="bullet-list">
+            <li><strong>Divisores inteligentes:</strong> los <em>splitters</em> permiten filtrar un ítem concreto o definir prioridad de entrada/salida para equilibrar un <em>Main Bus</em>.</li>
+            <li><strong>Red ferroviaria:</strong> locomotoras con horarios dinámicos, señales de cadena/raíl y estaciones configuradas para evitar bloqueos muertos en cruces complejos.</li>
+            <li><strong>Logística aérea:</strong> drones logísticos de solicitud y provisión ideales para centros comerciales internos (<em>mall</em>) o entregas de alta densidad.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="diagram-grid">
+        <figure class="diagram-card">
+          <figcaption class="diagram-title">
+            <span class="accent-mindustry">Topología Mindustry: Contacto Directo</span>
+            <span class="pill pill-neutral">1 Carril por cinta</span>
+          </figcaption>
+          <div class="svg-frame">
+            <svg viewBox="0 0 460 135" role="img" aria-label="Esquema de logística en Mindustry: cinta directa a router hacia dos torretas sin insertadores">
+              <rect x="14" y="48" width="84" height="38" rx="5" fill="#10161f" stroke="#22d3ee" stroke-width="1.5" />
+              <text x="56" y="71" fill="#eef4fa" font-size="11" font-family="monospace" text-anchor="middle">Fábrica</text>
+
+              <rect x="98" y="60" width="74" height="14" fill="#1a2433" stroke="#22d3ee" stroke-width="1.2" />
+              <polygon points="128,63 136,67 128,71" fill="#22d3ee" />
+              <polygon points="148,63 156,67 148,71" fill="#22d3ee" />
+
+              <rect x="172" y="51" width="32" height="32" rx="4" fill="#141c27" stroke="#10b981" stroke-width="1.8" />
+              <text x="188" y="71" fill="#10b981" font-size="10" font-family="monospace" text-anchor="middle">RTR</text>
+
+              <line x1="204" y1="67" x2="255" y2="34" stroke="#22d3ee" stroke-width="2" />
+              <line x1="204" y1="67" x2="255" y2="100" stroke="#22d3ee" stroke-width="2" />
+
+              <rect x="255" y="16" width="94" height="36" rx="5" fill="#10161f" stroke="#22d3ee" stroke-width="1.5" />
+              <text x="302" y="38" fill="#eef4fa" font-size="10.5" font-family="monospace" text-anchor="middle">Torreta A</text>
+
+              <rect x="255" y="82" width="94" height="36" rx="5" fill="#10161f" stroke="#22d3ee" stroke-width="1.5" />
+              <text x="302" y="104" fill="#eef4fa" font-size="10.5" font-family="monospace" text-anchor="middle">Torreta B</text>
+
+              <text x="398" y="59" fill="#9fb0c3" font-size="9.5" font-family="monospace" text-anchor="middle">Cero brazos</text>
+              <text x="398" y="74" fill="#22d3ee" font-size="9.5" font-family="monospace" text-anchor="middle">Diseño compacto</text>
+            </svg>
+          </div>
+        </figure>
+
+        <figure class="diagram-card">
+          <figcaption class="diagram-title">
+            <span class="accent-factorio">Topología Factorio: Doble Carril + Brazo</span>
+            <span class="pill pill-neutral">2 Carriles independientes</span>
+          </figcaption>
+          <div class="svg-frame">
+            <svg viewBox="0 0 460 135" role="img" aria-label="Esquema de logística en Factorio: cinta de dos carriles con insertadores transfiriendo materiales a máquina de ensamblaje">
+              <rect x="18" y="24" width="160" height="24" rx="3" fill="#141c27" stroke="#f59e0b" stroke-width="1.5" />
+              <line x1="18" y1="36" x2="178" y2="36" stroke="#364966" stroke-width="1" stroke-dasharray="4 3" />
+              <circle cx="48" cy="30" r="3.2" fill="#f59e0b" />
+              <circle cx="94" cy="30" r="3.2" fill="#f59e0b" />
+              <rect x="64" y="39" width="7" height="5" fill="#38bdf8" />
+              <rect x="122" y="39" width="7" height="5" fill="#38bdf8" />
+              <text x="98" y="16" fill="#f59e0b" font-size="9.5" font-family="monospace" text-anchor="middle">Cinta (Cobre / Hierro)</text>
+
+              <line x1="98" y1="48" x2="98" y2="74" stroke="#ff7a1a" stroke-width="2.5" />
+              <circle cx="98" cy="61" r="5" fill="#0a0f16" stroke="#ff7a1a" stroke-width="1.8" />
+              <text x="150" y="65" fill="#b4c2d4" font-size="9.5" font-family="monospace">Insertador</text>
+
+              <rect x="46" y="76" width="106" height="42" rx="5" fill="#10161f" stroke="#f59e0b" stroke-width="1.8" />
+              <text x="99" y="101" fill="#eef4fa" font-size="10.5" font-family="monospace" text-anchor="middle">Ensambladora</text>
+
+              <line x1="152" y1="97" x2="215" y2="97" stroke="#ff7a1a" stroke-width="2.2" />
+              <rect x="215" y="85" width="120" height="24" rx="3" fill="#141c27" stroke="#ff7a1a" stroke-width="1.5" />
+              <text x="275" y="101" fill="#eef4fa" font-size="9.5" font-family="monospace" text-anchor="middle">Cinta de Salida</text>
+
+              <text x="396" y="64" fill="#9fb0c3" font-size="9.5" font-family="monospace" text-anchor="middle">Control por carril</text>
+              <text x="396" y="79" fill="#f59e0b" font-size="9.5" font-family="monospace" text-anchor="middle">Cero atasco mixto</text>
+            </svg>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. GENERACIÓN Y REDES DE ENERGÍA -->
+    <section id="energia" class="section-block" aria-labelledby="h-energia">
+      <div class="section-head">
+        <h2 id="h-energia">02. Generación y redes de energía</h2>
+        <span class="section-tag">Potencia, Almacenamiento y Apagones</span>
+      </div>
+
+      <div class="versus-grid">
+        <article class="card card-mindustry">
+          <div class="card-header">
+            <h3 class="accent-mindustry">Mindustry: Redes elásticas con diodos</h3>
+            <span class="pill pill-mindustry">Reactores Críticos</span>
+          </div>
+          <p>
+            Los nodos eléctricos conectan automáticamente cualquier máquina dentro de su radio o mediante enlaces largos
+            de torres de sobrecarga. La electricidad se comporta como un balance instantáneo de red con baterías
+            amortiguadoras.
+          </p>
+          <ul class="bullet-list">
+            <li><strong>Escala de generación:</strong> paneles solares y combustión inicial hasta reactores de torio, reactores de impacto (arranque con energía neta positiva) y fusión de neoplasma en Erekir.</li>
+            <li><strong>Fallo catastrófico:</strong> un reactor de torio sin fluido criogénico sobrecalienta y <strong>explota</strong> destruyendo el bloque industrial circundante.</li>
+            <li><strong>Aislamiento inteligente:</strong> los diodos permiten que una subred crítica (como bombas de refrigerante) quede protegida ante caídas del frente defensivo.</li>
+          </ul>
+        </article>
+
+        <article class="card card-factorio">
+          <div class="card-header">
+            <h3 class="accent-factorio">Factorio: Termodinámica y prioridad por fuente</h3>
+            <span class="pill pill-factorio">Espiral de Apagón</span>
+          </div>
+          <p>
+            La red eléctrica distingue prioridades estrictas: paneles solares (primaria), máquinas de vapor/turbinas
+            (secundaria) y acumuladores (terciaria). Si la demanda supera la oferta, toda la fábrica reduce velocidad
+            de forma proporcional.
+          </p>
+          <ul class="bullet-list">
+            <li><strong>Espiral de muerte térmica:</strong> menos energía ralentiza taladros de carbón e insertadores de calderas, lo que reduce aún más el vapor hasta provocar un apagón total.</li>
+            <li><strong>Energía nuclear avanzada:</strong> reactores con bonificación por adyacencia, intercambiadores de calor, tuberías térmicas y almacenamiento en tanques de vapor.</li>
+            <li><strong>Interruptores de red:</strong> los <em>Power Switches</em> controlados por circuito desconectan bloques enteros o reservas de vapor cuando cae la carga de acumuladores.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. DEFENSA Y COMBATE INTEGRADO -->
+    <section id="defensa" class="section-block" aria-labelledby="h-defensa">
+      <div class="section-head">
+        <h2 id="h-defensa">03. Defensa y combate integrado</h2>
+        <span class="section-tag">Supervivencia de Infraestructura</span>
+      </div>
+
+      <div class="cards-grid-3">
+        <article class="card card-mindustry">
+          <div class="card-header">
+            <h3 class="accent-mindustry">Doctrina Mindustry</h3>
+            <span class="pill pill-mindustry">Core Defense</span>
+          </div>
+          <p>
+            El combate forma parte inseparable de la cadena productiva. Cada munición distinta (grafito, silicio teledirigido,
+            piratita incendiaria o líquido criogénico para acelerar disparo) altera drásticamente el DPS y el alcance de
+            cada torreta.
+          </p>
+          <p>
+            Además, fabricar escuadrones de unidades aéreas, terrestres y mechas permite automatizar reparaciones,
+            reconstrucción de planos destruidos y asaltos directos contra núcleos enemigos.
+          </p>
+        </article>
+
+        <article class="card card-factorio">
+          <div class="card-header">
+            <h3 class="accent-factorio">Doctrina Factorio</h3>
+            <span class="pill pill-factorio">Perímetro Reactivo</span>
+          </div>
+          <p>
+            Los ataques surgen como respuesta biológica a la <strong>nube de contaminación</strong> generada por hornos,
+            taladros y ensambladoras. A mayor contaminación absorbida por nidos alienígenas, mayores oleadas y mayor
+            nivel evolutivo de los enemigos.
+          </p>
+          <p>
+            Los jugadores consolidan murallas en dientes de dragón apoyadas por lanzallamas, torretas láser, trenes de
+            artillería de largo alcance y drones de construcción que reparan automáticamente cada brecha.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>Comparativa de presión armada</h3>
+            <span class="pill pill-neutral">Métricas Clave</span>
+          </div>
+
+          <div class="metrics-box">
+            <div class="metric-row">
+              <div class="metric-head">
+                <span>Peso del combate en el ciclo</span>
+                <span>Mindustry 95% / Factorio 65%</span>
+              </div>
+              <div class="meter-dual">
+                <div class="meter-track"><div class="meter-fill meter-mindustry w-95"></div></div>
+                <div class="meter-track"><div class="meter-fill meter-factorio w-65"></div></div>
+              </div>
+            </div>
+
+            <div class="metric-row">
+              <div class="metric-head">
+                <span>Variedad de unidades aliadas</span>
+                <span>Mindustry 90% / Factorio 60%</span>
+              </div>
+              <div class="meter-dual">
+                <div class="meter-track"><div class="meter-fill meter-mindustry w-90"></div></div>
+                <div class="meter-track"><div class="meter-fill meter-factorio w-60"></div></div>
+              </div>
+            </div>
+
+            <div class="metric-row">
+              <div class="metric-head">
+                <span>Logística de munición a distancia</span>
+                <span>Mindustry 75% / Factorio 90%</span>
+              </div>
+              <div class="meter-dual">
+                <div class="meter-track"><div class="meter-fill meter-mindustry w-75"></div></div>
+                <div class="meter-track"><div class="meter-fill meter-factorio w-90"></div></div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. PROGRAMACIÓN LÓGICA Y CIRCUITOS -->
+    <section id="logica" class="section-block" aria-labelledby="h-logica">
+      <div class="section-head">
+        <h2 id="h-logica">04. Programación lógica y redes de circuitos</h2>
+        <span class="section-tag">MLOG vs. Combinadores</span>
+      </div>
+
+      <div class="versus-grid">
+        <article class="card card-mindustry">
+          <div class="card-header">
+            <h3 class="accent-mindustry">Mindustry: Procesadores imperativos (MLOG)</h3>
+            <span class="pill pill-mindustry">Código Secuencial</span>
+          </div>
+          <p>
+            Los microprocesadores, procesadores lógicos e hiperprocesadores ejecutan instrucciones secuenciales al estilo
+            ensamblador. Un solo bloque puede leer sensores de estado, apagar reactores en emergencia, dibujar gráficos
+            en pantallas táctiles y ordenar a docenas de unidades transportar recursos o curar estructuras.
+          </p>
+          <pre class="code-panel" aria-label="Ejemplo de pseudocódigo MLOG para corte de emergencia en reactor"><code>sensor cryo reactor1 @cryofluid
+jump 4 lessThan cryo 10
+control enabled reactor1 1
+end
+control enabled reactor1 0</code></pre>
+        </article>
+
+        <article class="card card-factorio">
+          <div class="card-header">
+            <h3 class="accent-factorio">Factorio: Circuitos de señales paralelas</h3>
+            <span class="pill pill-factorio">Electrónica Digital</span>
+          </div>
+          <p>
+            En lugar de ejecutar líneas secuenciales por defecto, cada cable rojo o verde transporta simultáneamente
+            vectores de señales enteras (32 bits con signo) evaluadas cada tick (60 Hz). Los combinadores aritméticos,
+            decodificadores y selectores permiten crear contadores, memorias SR-latch y despachadores de trenes dinámicos.
+          </p>
+          <pre class="code-panel factorio-code" aria-label="Regla típica de circuito en Factorio para control de craqueo de petróleo"><code>[Tanque Petróleo Pesado] ──(Cable Rojo)──▶ [Bomba]
+Condición de activación:
+  [Petróleo Pesado] &gt; [Petróleo Ligero]
+  → Activa craqueo solo ante excedente</code></pre>
+        </article>
+      </div>
+
+      <div class="table-wrap" style="margin-top: 1.5rem;">
+        <table class="data-table">
+          <caption>Resumen comparativo de capacidades de automatización programable</caption>
+          <thead>
+            <tr>
+              <th scope="col">Capacidad lógica</th>
+              <th scope="col" class="col-mindustry">Procesadores Mindustry</th>
+              <th scope="col" class="col-factorio">Red de Circuitos Factorio</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Modelo de ejecución</th>
+              <td>Imperativo paso a paso (velocidad fija en instrucciones por segundo según nivel de procesador).</td>
+              <td>Flujo paralelo síncrono de señales por tick (1 tick de propagación por combinador).</td>
+            </tr>
+            <tr>
+              <th scope="row">Interfaz visual</th>
+              <td>Editor de bloques arrastrables en juego + soporte para copiar/pegar texto MLOG plano.</td>
+              <td>Cableado físico sobre entidades, paneles de condiciones y lámparas RGB / pantallas de estado.</td>
+            </tr>
+            <tr>
+              <th scope="row">Control de agentes</th>
+              <td>Vinculación directa (<em>ubind</em> / <em>ucontrol</em>) para mover tropas o drones de minería.</td>
+              <td>Control indirecto mediante trenes dinámicos, interrupciones y solicitudes a robopuertos.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Mindustry vs. Factorio: Duelo de Sistemas de Ingeniería &middot; Auditoría técnica de subsistemas.</p>
+      <nav class="footer-links" aria-label="Navegación de pie de página">
+        <a href="index.html">Resumen</a>
+        <a href="sistemas.html">Sistemas Técnicos</a>
+        <a href="veredicto.html">Veredicto y Uso</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
